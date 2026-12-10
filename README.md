@@ -1,4 +1,3 @@
-# ts-module1-python
 # TS Module 1 - Python
 
 Welcome to my Python learning journey with TS Academy.
